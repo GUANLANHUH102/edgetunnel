@@ -1,6 +1,10 @@
 # 家庭电视订阅
 
-本分支托管港澳电视M3U播放列表。在播放器中选择“添加订阅”或“网络播放列表”，粘贴对应原始文件链接。
+大陆直连频道统一维护在原有总清单direct.m3u。以后新增或替换直播源只更新原清单，用户在播放器内刷新原订阅即可，不需要新增播放列表。
+
+固定总清单链接：https://cdn.jsdelivr.net/gh/GUANLANHUH102/edgetunnel@tv-subscriptions/direct.m3u
+
+此前已发出的hoy.m3u和macau.m3u保留为总清单的兼容副本，内容已同步为相同的8个频道、10条地址；后续维护时同步现有副本，不再新建分台订阅。香港线路版hk.m3u仍单独保留给需要香港线路的设备。
 
 - [大陆直连版](https://raw.githubusercontent.com/GUANLANHUH102/edgetunnel/tv-subscriptions/direct.m3u)：无线新闻台（TVB83）、翡翠台、明珠台、TVB Plus、澳门莲花卫视、HOY76/77/78。共8个频道、10条地址，包含无线新闻720备用和明珠台备用。
 - [香港线路版](https://raw.githubusercontent.com/GUANLANHUH102/edgetunnel/tv-subscriptions/hk.m3u)：无线新闻台、HOY76/77/78、澳门资讯、澳门-Macau、港台31/32、TVB Drama及TVB备用地址。
@@ -15,7 +19,7 @@
 
 ## 有线新闻与HOY：2026年12月17日更新
 
-新找到的HOY76、77、78第三方转播源均通过大陆CN出口70秒取样、60秒音视频解码、直播清单持续更新及多时点台标画面核对；均为1920×1080 H.264/AAC。默认安卓User-Agent且不带Referer也能取得实际节目分片。三台已加入direct.m3u，另有独立的[hoy.m3u](https://cdn.jsdelivr.net/gh/GUANLANHUH102/edgetunnel@tv-subscriptions/hoy.m3u)。播放器内选择“新的M3U播放列表”，把该M3U链接填入“链接到播放列表”。
+新找到的HOY76、77、78第三方转播源均通过大陆CN出口70秒取样、60秒音视频解码、直播清单持续更新及多时点台标画面核对；均为1920×1080 H.264/AAC。默认安卓User-Agent且不带Referer也能取得实际节目分片。三台已加入原有direct.m3u总清单。播放器刷新原订阅即可；此前分台链接也已同步为总清单。
 
 旧收费有线电视服务已于2023年停止，新闻内容可通过HOY78等平台观看。[有线官方平台说明](https://csweb.cabletv.com.hk/platform-info/icable-news)。旧live_freedirect新闻入口本轮显示维修画面，已排除。新HOY地址来自第三方转播服务，三台依赖同一服务，不能作为互相独立的备用线路；本轮结果不代表长期可用。
 
