@@ -1,0 +1,14 @@
+#EXTM3U
+# Tested 2026-12-16 Asia/Shanghai. Computer network check; Android TV not tested.
+#EXTINF:-1 tvg-id="TVBJade.hk" group-title="香港",翡翠台
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="TVBPearl.hk" group-title="香港",明珠台
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="TVBPlus.hk" group-title="香港",TVB Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://167.88.62.43:64012/0.ts
+#EXTINF:-1 tvg-id="TVBPearl.hk" group-title="备用",明珠台（备用）
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://cdn3.indevs.in/stream/tvb/mzt/

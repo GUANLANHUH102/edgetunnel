@@ -1,0 +1,35 @@
+#EXTM3U
+# Tested 2026-12-16 Asia/Shanghai. Computer network check; Android TV not tested.
+#EXTINF:-1 tvg-id="HOY76.hk" group-title="香港",HOY 76
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
+#EXTINF:-1 tvg-id="HOYTV.hk" group-title="香港",HOY 77
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
+#EXTINF:-1 tvg-id="HOYInfotainment.hk" group-title="香港",HOY 78
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
+#EXTINF:-1 tvg-id="TDMInformacao.mo" group-title="澳门",澳门资讯
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://globallive.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMMacau.mo" group-title="澳门",澳门-Macau
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://globallive.tdm.com.mo/ch3/ch3.live/playlist.m3u8
+#EXTINF:-1 tvg-id="RTHKTV31.hk" group-title="香港",港台电视31
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://cdn.qd.je/163189.php?id=rthk31
+#EXTINF:-1 tvg-id="RTHKTV32.hk" group-title="香港",港台电视32
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://cdn.qd.je/163189.php?id=rthk32
+#EXTINF:-1 tvg-id="TVBDrama.hk" group-title="香港",TVB Drama
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://cdn.qd.je/163189/tvbd
+#EXTINF:-1 tvg-id="TVBJade.hk" group-title="备用",翡翠台（香港线路备用）
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://cdn5.163189.xyz/163189/fct2
+#EXTINF:-1 tvg-id="TVBPearl.hk" group-title="备用",明珠台（香港线路备用）
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 tvg-id="TVBPlus.hk" group-title="备用",TVB Plus（香港线路备用）
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://cdn5.163189.xyz/163189/tvbp
