@@ -2,7 +2,7 @@
 
 本分支托管两份港澳电视M3U播放列表。在播放器中选择“添加订阅”或“网络播放列表”，粘贴对应原始文件链接。
 
-- [大陆直连版](https://raw.githubusercontent.com/GUANLANHUH102/edgetunnel/tv-subscriptions/direct.m3u)：无线新闻台（TVB83）、翡翠台、明珠台、TVB Plus。共4个频道、6条地址，包含无线新闻720备用和明珠台备用。
+- [大陆直连版](https://raw.githubusercontent.com/GUANLANHUH102/edgetunnel/tv-subscriptions/direct.m3u)：无线新闻台（TVB83）、翡翠台、明珠台、TVB Plus、澳门莲花卫视。共5个频道、7条地址，包含无线新闻720备用和明珠台备用。
 - [香港线路版](https://raw.githubusercontent.com/GUANLANHUH102/edgetunnel/tv-subscriptions/hk.m3u)：无线新闻台、HOY76/77/78、澳门资讯、澳门-Macau、港台31/32、TVB Drama及TVB备用地址。
 
 维护时切换至tv-subscriptions分支，编辑direct.m3u或hk.m3u并保存。分支名和文件名保持不变，订阅链接就保持不变；播放器刷新频道后读取更新。没有自动检测或自动换源任务。
@@ -20,3 +20,11 @@
 ## 测试范围
 
 原有频道记录为2026年12月16日的电脑网络结果；无线新闻台直连更新为2026年12月17日。尚未在REDMI A43上实测，也未做全天稳定性测试。第三方地址与服务方地区策略可能变化。
+
+## 澳门莲花卫视：2026年12月17日更新
+
+已从[澳门莲花卫视官网](https://www.lotustv.mo/)首页当前直播播放器取得官方HLS，加入大陆直连版。通过大陆CN出口、关闭TUN且无代理环境的70秒取样/60秒音视频解码、多时点节目画面和持续更新清单核验；实际为1920×1080 H.264/AAC。测试时播出《巴拿马裁缝》，出现澳门莲花/LOTUS MACAU台标。播放器默认User-Agent、不带Referer也能取得节目分片。
+
+本轮另测试澳广视六台、澳亚卫视及公开列表内其他澳门入口，未找到通过大陆直连的节目源，未将它们列入直连版。该结论仅针对本轮网络与测试时刻。
+
+本地简化文件home-tv.m3u与在线列表一致，共7条地址；用本地文件导入的设备需要重新选择更新后的文件。官方更换直播间或签名失效时需维护地址，订阅链接保持不变。
