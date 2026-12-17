@@ -19,3 +19,6 @@ https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-id="TVBNewsChannel.hk" group-title="备用",无线新闻台（720备用）
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1797340589~exp=1799932589~acl=/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/*~hmac=28ec1068d974aa24f1efeaa2463e894a629b0286fd6774dd50399ab0d0e88bd6&p=3202
+# Macau Lotus official live stream checked DIRECT (CN) 2026-12-17; 60s AV decode.
+#EXTINF:-1 tvg-id="LotusTV.mo" group-title="澳门",澳门莲花卫视
+https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=f164c91fb417b1f5e212715a30569b3c-9c10a415941144c372a699a0c6ed6588&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
