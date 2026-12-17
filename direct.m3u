@@ -1,5 +1,9 @@
 #EXTM3U
 # Tested 2026-12-16 Asia/Shanghai. Computer network check; Android TV not tested.
+# TVB News checked DIRECT (CN) 2026-12-17; signed stream expiry 2027-01-14.
+#EXTINF:-1 tvg-id="TVBNewsChannel.hk" group-title="香港",无线新闻台（TVB83）
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1797340589~exp=1799932589~acl=/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/*~hmac=28ec1068d974aa24f1efeaa2463e894a629b0286fd6774dd50399ab0d0e88bd6&p=3000
 #EXTINF:-1 tvg-id="TVBJade.hk" group-title="香港",翡翠台
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -12,3 +16,6 @@ http://167.88.62.43:64012/0.ts
 #EXTINF:-1 tvg-id="TVBPearl.hk" group-title="备用",明珠台（备用）
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 tvg-id="TVBNewsChannel.hk" group-title="备用",无线新闻台（720备用）
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1797340589~exp=1799932589~acl=/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/*~hmac=28ec1068d974aa24f1efeaa2463e894a629b0286fd6774dd50399ab0d0e88bd6&p=3202
