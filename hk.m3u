@@ -1,5 +1,9 @@
 #EXTM3U
 # Tested 2026-12-16 Asia/Shanghai. Computer network check; Android TV not tested.
+# TVB News checked 2026-12-17; HK exit; signed stream expiry 2027-01-13.
+#EXTINF:-1 tvg-id="TVBNewsChannel.hk" group-title="香港",无线新闻台（TVB83）
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1797240268~exp=1799832268~acl=/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/*~hmac=cc0b797a0a41deda525bcb46a10e490f19d02628fdc229639eb4be17e02f00f1&p=3000
 #EXTINF:-1 tvg-id="HOY76.hk" group-title="香港",HOY 76
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
