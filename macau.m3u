@@ -33,3 +33,66 @@ http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=f164c91fb417b1f5e212715a30569b3c-9c10a415941144c372a699a0c6ed6588&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
 #EXTINF:-1 group-title="港澳",HOY 78（待修复）
 https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
+#EXTINF:-1 group-title="央视",CCTV-1 综合
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv1
+#EXTINF:-1 group-title="央视",CCTV-2 财经
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/so/tool/live/20261201111516_00002.m3u8
+#EXTINF:-1 group-title="央视",CCTV-3 综艺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8
+#EXTINF:-1 group-title="央视",CCTV-4 中文国际
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv4
+#EXTINF:-1 group-title="央视",CCTV-5 体育
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV-5+ 体育赛事
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
+#EXTINF:-1 group-title="央视",CCTV-6 电影
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://122.136.195.178:8085/hls/6/index.m3u8
+#EXTINF:-1 group-title="央视",CCTV-7 国防军事
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv7
+#EXTINF:-1 group-title="央视",CCTV-8 电视剧
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
+#EXTINF:-1 group-title="央视",CCTV-9 纪录
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv9
+#EXTINF:-1 group-title="央视",CCTV-10 科教
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv10
+#EXTINF:-1 group-title="央视",CCTV-11 戏曲
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://120.198.84.146:9901/tsfile/live/1033_1.m3u8
+#EXTINF:-1 group-title="央视",CCTV-12 社会与法
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv12
+#EXTINF:-1 group-title="央视",CCTV-13 新闻
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv13
+#EXTINF:-1 group-title="央视",CCTV-14 少儿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://120.198.84.146:9901/tsfile/live/1036_1.m3u8
+#EXTINF:-1 group-title="央视",CCTV-15 音乐
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV-16 奥林匹克
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://122.136.195.178:8085/hls/16/index.m3u8
+#EXTINF:-1 group-title="央视",CCTV-17 农业农村
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv17
+#EXTINF:-1 group-title="广东台",广东珠江
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://120.198.84.146:9901/tsfile/live/1012_1.m3u8
+#EXTINF:-1 group-title="广东台",广东民生（原公共）
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://120.198.84.146:9901/tsfile/live/1014_1.m3u8
+#EXTINF:-1 group-title="广东台",广东体育
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://120.198.84.146:9901/tsfile/live/1015_1.m3u8
