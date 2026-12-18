@@ -4,6 +4,8 @@
 
 固定总清单链接：https://cdn.jsdelivr.net/gh/GUANLANHUH102/edgetunnel@tv-subscriptions/direct.m3u
 
+当前排列（2026年12月18日）：14条地址全部统一在“港澳”分组，同台主线与备用相邻，HOY 78以“HOY 78（待修复）”显示并放在最后。本次仅整理名称、分组与顺序，直播地址保持不变。下方历史维护记录中的其他分组名称已统一合并。
+
 此前已发出的hoy.m3u和macau.m3u保留为总清单的兼容副本，内容已同步为相同的10个频道、14条地址；后续维护时同步现有副本，不再新建分台订阅。香港线路版hk.m3u仍单独保留给需要香港线路的设备。
 
 - [大陆直连版](https://raw.githubusercontent.com/GUANLANHUH102/edgetunnel/tv-subscriptions/direct.m3u)：无线新闻台（TVB83）、翡翠台、明珠台、TVB Plus、澳门莲花卫视、HOY76/77/78、凤凰中文台、凤凰资讯台。共10个频道、14条地址，包含无线新闻720备用和明珠台备用。
