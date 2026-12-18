@@ -35,7 +35,7 @@ https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=f164c91fb417b
 https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 #EXTINF:-1 group-title="央视",CCTV-1 综合
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-http://8.138.7.223/tv/cctvnews.php?id=cctv1
+http://120.198.84.146:9901/tsfile/live/1023_1.m3u8
 #EXTINF:-1 group-title="央视",CCTV-2 财经
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/so/tool/live/20261201111516_00002.m3u8
