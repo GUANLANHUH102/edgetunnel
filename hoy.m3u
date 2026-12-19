@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="01 翡翠台" tvg-chno="1" channel-number="1",01 翡翠台
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-http://120.198.84.146:9901/tsfile/live/1020_1.m3u8
+https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 #EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="02 翡翠台（备用）" tvg-chno="2" channel-number="2",02 翡翠台（备用）
-http://120.234.44.98:18180/TV00000000000000000032@HHZT
+http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="TVBPlus.hk" group-title="港澳" tvg-name="03 TVB Plus" tvg-chno="3" channel-number="3",03 TVB Plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://167.88.62.43:64012/0.ts
@@ -15,7 +15,7 @@ https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h2
 https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1797340589~exp=1799932589~acl=/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/*~hmac=28ec1068d974aa24f1efeaa2463e894a629b0286fd6774dd50399ab0d0e88bd6&p=3202
 #EXTINF:-1 tvg-id="TVBPearl.hk" group-title="港澳" tvg-name="06 明珠台" tvg-chno="6" channel-number="6",06 明珠台
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
+http://112.92.129.96:9898/hls/110/index.m3u8
 #EXTINF:-1 tvg-id="TVBPearl.hk" group-title="港澳" tvg-name="07 明珠台（备用）" tvg-chno="7" channel-number="7",07 明珠台（备用）
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://cdn3.indevs.in/stream/tvb/mzt/
