@@ -1,98 +1,98 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="01 翡翠台" tvg-chno="1" channel-number="1",01 翡翠台
+#EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="翡翠台" tvg-chno="1" channel-number="1",翡翠台
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
-#EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="02 翡翠台（备用）" tvg-chno="2" channel-number="2",02 翡翠台（备用）
+#EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="翡翠台（备用）" tvg-chno="2" channel-number="2",翡翠台（备用）
 http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="TVBPlus.hk" group-title="港澳" tvg-name="03 TVB Plus" tvg-chno="3" channel-number="3",03 TVB Plus
+#EXTINF:-1 tvg-id="TVBPlus.hk" group-title="港澳" tvg-name="TVB Plus" tvg-chno="3" channel-number="3",TVB Plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://167.88.62.43:64012/0.ts
-#EXTINF:-1 tvg-id="TVBNewsChannel.hk" group-title="港澳" tvg-name="04 无线新闻台" tvg-chno="4" channel-number="4",04 无线新闻台
+#EXTINF:-1 tvg-id="TVBNewsChannel.hk" group-title="港澳" tvg-name="无线新闻台" tvg-chno="4" channel-number="4",无线新闻台
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1797340589~exp=1799932589~acl=/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/*~hmac=28ec1068d974aa24f1efeaa2463e894a629b0286fd6774dd50399ab0d0e88bd6&p=3000
-#EXTINF:-1 tvg-id="TVBNewsChannel.hk" group-title="港澳" tvg-name="05 无线新闻台（备用）" tvg-chno="5" channel-number="5",05 无线新闻台（备用）
+#EXTINF:-1 tvg-id="TVBNewsChannel.hk" group-title="港澳" tvg-name="无线新闻台（备用）" tvg-chno="5" channel-number="5",无线新闻台（备用）
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1797340589~exp=1799932589~acl=/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/*~hmac=28ec1068d974aa24f1efeaa2463e894a629b0286fd6774dd50399ab0d0e88bd6&p=3202
-#EXTINF:-1 tvg-id="TVBPearl.hk" group-title="港澳" tvg-name="06 明珠台" tvg-chno="6" channel-number="6",06 明珠台
+#EXTINF:-1 tvg-id="TVBPearl.hk" group-title="港澳" tvg-name="明珠台" tvg-chno="6" channel-number="6",明珠台
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://112.92.129.96:9898/hls/110/index.m3u8
-#EXTINF:-1 tvg-id="TVBPearl.hk" group-title="港澳" tvg-name="07 明珠台（备用）" tvg-chno="7" channel-number="7",07 明珠台（备用）
+#EXTINF:-1 tvg-id="TVBPearl.hk" group-title="港澳" tvg-name="明珠台（备用）" tvg-chno="7" channel-number="7",明珠台（备用）
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://cdn3.indevs.in/stream/tvb/mzt/
-#EXTINF:-1 group-title="港澳" tvg-name="08 HOY 76" tvg-chno="8" channel-number="8",08 HOY 76
+#EXTINF:-1 group-title="港澳" tvg-name="HOY 76" tvg-chno="8" channel-number="8",HOY 76
 https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
-#EXTINF:-1 group-title="港澳" tvg-name="09 HOY 77" tvg-chno="9" channel-number="9",09 HOY 77
+#EXTINF:-1 group-title="港澳" tvg-name="HOY 77" tvg-chno="9" channel-number="9",HOY 77
 http://120.234.44.98:18180/TV00000000000000000036@HHZT
-#EXTINF:-1 group-title="港澳" tvg-name="10 HOY 77（备用）" tvg-chno="10" channel-number="10",10 HOY 77（备用）
+#EXTINF:-1 group-title="港澳" tvg-name="HOY 77（备用）" tvg-chno="10" channel-number="10",HOY 77（备用）
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
-#EXTINF:-1 group-title="港澳" tvg-name="11 HOY 78" tvg-chno="11" channel-number="11",11 HOY 78
+#EXTINF:-1 group-title="港澳" tvg-name="HOY 78" tvg-chno="11" channel-number="11",HOY 78
 https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
-#EXTINF:-1 group-title="港澳" tvg-name="12 凤凰中文台" tvg-chno="12" channel-number="12",12 凤凰中文台
+#EXTINF:-1 group-title="港澳" tvg-name="凤凰中文台" tvg-chno="12" channel-number="12",凤凰中文台
 http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="港澳" tvg-name="13 凤凰资讯台" tvg-chno="13" channel-number="13",13 凤凰资讯台
+#EXTINF:-1 group-title="港澳" tvg-name="凤凰资讯台" tvg-chno="13" channel-number="13",凤凰资讯台
 http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="LotusTV.mo" group-title="港澳" tvg-name="14 澳门莲花卫视" tvg-chno="14" channel-number="14",14 澳门莲花卫视
+#EXTINF:-1 tvg-id="LotusTV.mo" group-title="港澳" tvg-name="澳门莲花卫视" tvg-chno="14" channel-number="14",澳门莲花卫视
 https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=f164c91fb417b1f5e212715a30569b3c-9c10a415941144c372a699a0c6ed6588&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
-#EXTINF:-1 group-title="广东" tvg-name="15 广东珠江" tvg-chno="15" channel-number="15",15 广东珠江
+#EXTINF:-1 group-title="广东" tvg-name="广东珠江" tvg-chno="15" channel-number="15",广东珠江
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://120.198.84.146:9901/tsfile/live/1012_1.m3u8
-#EXTINF:-1 group-title="广东" tvg-name="16 广东民生" tvg-chno="16" channel-number="16",16 广东民生
+#EXTINF:-1 group-title="广东" tvg-name="广东民生" tvg-chno="16" channel-number="16",广东民生
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://120.198.84.146:9901/tsfile/live/1014_1.m3u8
-#EXTINF:-1 group-title="广东" tvg-name="17 广东体育" tvg-chno="17" channel-number="17",17 广东体育
+#EXTINF:-1 group-title="广东" tvg-name="广东体育" tvg-chno="17" channel-number="17",广东体育
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://120.198.84.146:9901/tsfile/live/1015_1.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="18 CCTV-1 综合" tvg-chno="18" channel-number="18",18 CCTV-1 综合
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-1 综合" tvg-chno="18" channel-number="18",CCTV-1 综合
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://120.198.84.146:9901/tsfile/live/1023_1.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="19 CCTV-2 财经" tvg-chno="19" channel-number="19",19 CCTV-2 财经
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-2 财经" tvg-chno="19" channel-number="19",CCTV-2 财经
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/so/tool/live/20261201111516_00002.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="20 CCTV-3 综艺" tvg-chno="20" channel-number="20",20 CCTV-3 综艺
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-3 综艺" tvg-chno="20" channel-number="20",CCTV-3 综艺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="21 CCTV-4 中文国际" tvg-chno="21" channel-number="21",21 CCTV-4 中文国际
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-4 中文国际" tvg-chno="21" channel-number="21",CCTV-4 中文国际
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/tv/cctvnews.php?id=cctv4
-#EXTINF:-1 group-title="央视" tvg-name="22 CCTV-5 体育" tvg-chno="22" channel-number="22",22 CCTV-5 体育
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-5 体育" tvg-chno="22" channel-number="22",CCTV-5 体育
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="23 CCTV-5+ 体育赛事" tvg-chno="23" channel-number="23",23 CCTV-5+ 体育赛事
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-5+ 体育赛事" tvg-chno="23" channel-number="23",CCTV-5+ 体育赛事
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="24 CCTV-6 电影" tvg-chno="24" channel-number="24",24 CCTV-6 电影
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-6 电影" tvg-chno="24" channel-number="24",CCTV-6 电影
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://122.136.195.178:8085/hls/6/index.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="25 CCTV-7 国防军事" tvg-chno="25" channel-number="25",25 CCTV-7 国防军事
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-7 国防军事" tvg-chno="25" channel-number="25",CCTV-7 国防军事
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/tv/cctvnews.php?id=cctv7
-#EXTINF:-1 group-title="央视" tvg-name="26 CCTV-8 电视剧" tvg-chno="26" channel-number="26",26 CCTV-8 电视剧
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-8 电视剧" tvg-chno="26" channel-number="26",CCTV-8 电视剧
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="27 CCTV-9 纪录" tvg-chno="27" channel-number="27",27 CCTV-9 纪录
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-9 纪录" tvg-chno="27" channel-number="27",CCTV-9 纪录
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/tv/cctvnews.php?id=cctv9
-#EXTINF:-1 group-title="央视" tvg-name="28 CCTV-10 科教" tvg-chno="28" channel-number="28",28 CCTV-10 科教
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-10 科教" tvg-chno="28" channel-number="28",CCTV-10 科教
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/tv/cctvnews.php?id=cctv10
-#EXTINF:-1 group-title="央视" tvg-name="29 CCTV-11 戏曲" tvg-chno="29" channel-number="29",29 CCTV-11 戏曲
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-11 戏曲" tvg-chno="29" channel-number="29",CCTV-11 戏曲
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://120.198.84.146:9901/tsfile/live/1033_1.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="30 CCTV-12 社会与法" tvg-chno="30" channel-number="30",30 CCTV-12 社会与法
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-12 社会与法" tvg-chno="30" channel-number="30",CCTV-12 社会与法
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/tv/cctvnews.php?id=cctv12
-#EXTINF:-1 group-title="央视" tvg-name="31 CCTV-13 新闻" tvg-chno="31" channel-number="31",31 CCTV-13 新闻
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-13 新闻" tvg-chno="31" channel-number="31",CCTV-13 新闻
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/tv/cctvnews.php?id=cctv13
-#EXTINF:-1 group-title="央视" tvg-name="32 CCTV-14 少儿" tvg-chno="32" channel-number="32",32 CCTV-14 少儿
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-14 少儿" tvg-chno="32" channel-number="32",CCTV-14 少儿
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://120.198.84.146:9901/tsfile/live/1036_1.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="33 CCTV-15 音乐" tvg-chno="33" channel-number="33",33 CCTV-15 音乐
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-15 音乐" tvg-chno="33" channel-number="33",CCTV-15 音乐
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="34 CCTV-16 奥林匹克" tvg-chno="34" channel-number="34",34 CCTV-16 奥林匹克
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-16 奥林匹克" tvg-chno="34" channel-number="34",CCTV-16 奥林匹克
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://122.136.195.178:8085/hls/16/index.m3u8
-#EXTINF:-1 group-title="央视" tvg-name="35 CCTV-17 农业农村" tvg-chno="35" channel-number="35",35 CCTV-17 农业农村
+#EXTINF:-1 group-title="央视" tvg-name="CCTV-17 农业农村" tvg-chno="35" channel-number="35",CCTV-17 农业农村
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/tv/cctvnews.php?id=cctv17
