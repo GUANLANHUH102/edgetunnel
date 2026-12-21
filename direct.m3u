@@ -1,4 +1,46 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="TVBPlus.hk" group-title="夜晚" tvg-name="TVB Plus" tvg-chno="3" channel-number="3",TVB Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://167.88.62.43:64012/0.ts
+#EXTINF:-1 group-title="夜晚" tvg-name="HOY 77（备用）" tvg-chno="10" channel-number="10",HOY 77（备用）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
+#EXTINF:-1 group-title="夜晚" tvg-name="HOY 78" tvg-chno="11" channel-number="11",HOY 78
+https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
+#EXTINF:-1 tvg-id="LotusTV.mo" group-title="夜晚" tvg-name="澳门莲花卫视" tvg-chno="14" channel-number="14",澳门莲花卫视
+https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=f164c91fb417b1f5e212715a30569b3c-9c10a415941144c372a699a0c6ed6588&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
+#EXTINF:-1 group-title="夜晚" tvg-name="广东珠江" tvg-chno="15" channel-number="15",广东珠江
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://120.198.84.146:9901/tsfile/live/1012_1.m3u8
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-3 综艺" tvg-chno="20" channel-number="20",CCTV-3 综艺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-5 体育" tvg-chno="22" channel-number="22",CCTV-5 体育
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-5+ 体育赛事" tvg-chno="23" channel-number="23",CCTV-5+ 体育赛事
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-8 电视剧" tvg-chno="26" channel-number="26",CCTV-8 电视剧
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-11 戏曲" tvg-chno="29" channel-number="29",CCTV-11 戏曲
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://120.198.84.146:9901/tsfile/live/1033_1.m3u8
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-12 社会与法" tvg-chno="30" channel-number="30",CCTV-12 社会与法
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv12
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-13 新闻" tvg-chno="31" channel-number="31",CCTV-13 新闻
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv13
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-14 少儿" tvg-chno="32" channel-number="32",CCTV-14 少儿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://120.198.84.146:9901/tsfile/live/1036_1.m3u8
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-15 音乐" tvg-chno="33" channel-number="33",CCTV-15 音乐
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 group-title="夜晚" tvg-name="CCTV-17 农业农村" tvg-chno="35" channel-number="35",CCTV-17 农业农村
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://8.138.7.223/tv/cctvnews.php?id=cctv17
 #EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="翡翠台" tvg-chno="1" channel-number="1",翡翠台
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://116.77.33.98:44330/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
