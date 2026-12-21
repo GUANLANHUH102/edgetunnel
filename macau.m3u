@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="翡翠台" tvg-chno="1" channel-number="1",翡翠台
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
-#EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="翡翠台（备用）" tvg-chno="2" channel-number="2",翡翠台（备用）
 http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="TVBJade.hk" group-title="港澳" tvg-name="翡翠台（备用）" tvg-chno="2" channel-number="2",翡翠台（备用）
+http://120.198.84.146:9901/tsfile/live/1020_1.m3u8
 #EXTINF:-1 tvg-id="TVBPlus.hk" group-title="港澳" tvg-name="TVB Plus" tvg-chno="3" channel-number="3",TVB Plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://167.88.62.43:64012/0.ts
