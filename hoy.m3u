@@ -11,6 +11,7 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 #EXTINF:-1 group-title="夜晚" tvg-name="凤凰资讯台" tvg-chno="13" channel-number="13",凤凰资讯台
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://120.237.39.10:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&down=1
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 #EXTINF:-1 tvg-id="LotusTV.mo" group-title="夜晚" tvg-name="澳门莲花卫视" tvg-chno="14" channel-number="14",澳门莲花卫视
 https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=f164c91fb417b1f5e212715a30569b3c-9c10a415941144c372a699a0c6ed6588&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
@@ -79,9 +80,11 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 #EXTINF:-1 group-title="港澳" tvg-name="HOY 78" tvg-chno="11" channel-number="11",HOY 78
 https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 #EXTINF:-1 group-title="港澳" tvg-name="凤凰中文台" tvg-chno="12" channel-number="12",凤凰中文台
+http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 #EXTINF:-1 group-title="港澳" tvg-name="凤凰资讯台" tvg-chno="13" channel-number="13",凤凰资讯台
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+http://120.237.39.10:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="LotusTV.mo" group-title="港澳" tvg-name="澳门莲花卫视" tvg-chno="14" channel-number="14",澳门莲花卫视
 https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=f164c91fb417b1f5e212715a30569b3c-9c10a415941144c372a699a0c6ed6588&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
 #EXTINF:-1 group-title="广东" tvg-name="广东珠江" tvg-chno="15" channel-number="15",广东珠江
@@ -147,3 +150,4 @@ http://122.136.195.178:8085/hls/16/index.m3u8
 #EXTINF:-1 group-title="央视" tvg-name="CCTV-17 农业农村" tvg-chno="35" channel-number="35",CCTV-17 农业农村
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://8.138.7.223/tv/cctvnews.php?id=cctv17
+
